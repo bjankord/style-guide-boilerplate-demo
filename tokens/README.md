@@ -1,0 +1,1 @@
+You can store design tokens as JSON in this directory and then reference them in MDX files to dynamically render them into the style-guide to document them.

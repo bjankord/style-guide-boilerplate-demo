@@ -1,0 +1,25 @@
+import spacing from '../../tokens/spacing.json'
+
+Use the spacing scale for margins, padding and gaps. Each step is a CSS
+variable, like `var(--space-3)`.
+
+<table class="token-table">
+  <thead>
+    <tr>
+      <th>Example</th>
+      <th>Token</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    {Object.entries(spacing).map(([name, value]) => (
+      <tr>
+        <td>
+          <span class="spacing-bar" style={{ width: `var(--${name})` }} />
+        </td>
+        <td><code>--{name}</code></td>
+        <td>{value}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>

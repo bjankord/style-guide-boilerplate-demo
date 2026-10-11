@@ -1,0 +1,17 @@
+{
+  "name": "style-guide-boilerplate-demo",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Demo for style-guide-boilerplate",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@bjankord/style-guide-boilerplate": "^4.0.0-rc.0",
+    "vite": "^8.3.4"
+  }
+}
