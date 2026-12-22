@@ -1,4 +1,4 @@
 ---
 title: Buttons
 ---
-Buttons use the brand color.
+You can also document components like buttons

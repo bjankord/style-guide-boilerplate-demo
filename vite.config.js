@@ -6,7 +6,7 @@ export default defineConfig({
     styleGuide({
       styles: ['./src/styles/main.css'],
       scripts: ['./src/scripts/main.js'],
-      title: 'Style Guide Boilerplate Demo',
+      title: 'Style Guide Boilerplate',
     }),
   ],
   server: {

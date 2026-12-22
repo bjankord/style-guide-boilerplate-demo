@@ -1,7 +1,6 @@
-# style-guide-boilerplate
+# style-guide-boilerplate demo
 
-A forkable boilerplate utilizing [style-guide-generator](https://github.com/bjankord/style-guide-generator).
-Copy the files, make it your own.
+A demo project for [style-guide-boilerplate](https://github.com/bjankord/style-guide-boilerplate)
 
 ```bash
 npm install

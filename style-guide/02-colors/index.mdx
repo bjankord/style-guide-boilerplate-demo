@@ -1,0 +1,15 @@
+import brand from "../../tokens/colors.json";
+
+You can store design tokens as JSON in under the `tokens` directory and then reference them in MDX files to dynamically render them however you want into the style-guide.
+
+Check out <a href="https://bjankord.github.io/color-swatch/" target="_blank">color-swatch</a> to help display style guide's colors.
+
+<ul class="swatches">
+  {Object.entries(brand).map(([name, value]) => (
+    <li class="swatch">
+      <div class="swatch-color" style={`background: ${value}`} />
+      <div class="swatch-name">{name}</div>
+      <code class="swatch-value">{value}</code>
+    </li>
+  ))}
+</ul>
