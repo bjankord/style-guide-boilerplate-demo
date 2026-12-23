@@ -1,4 +1,4 @@
 ---
 title: Buttons
 ---
-You can also document components like buttons
+You can also document components like buttons, etc

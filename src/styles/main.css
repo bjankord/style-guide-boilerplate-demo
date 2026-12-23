@@ -1,7 +1,7 @@
 /* This is the main stylesheet for your style guide. You can use this file to add any styles you want to apply to your style guide. */
 /* The styles below are just a starting point. You can remove them or change them as you see fit. */
 :root {
-  --brand: rgb(26, 188, 156);
+  --brand: #00897b;
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 1rem;
@@ -24,27 +24,19 @@ img, svg, video, audio {
 }
 
 /* Design token pages. The style guide leaves these to the project. */
-.swatches {
-  display: grid;
+.swatches-container {
+  display: flex;
+  flex-wrap: wrap;
   gap: 1.5rem;
-  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
-  list-style: none;
-  margin: 0 0 1.5rem;
-  padding: 0;
 }
 
-.swatch-color {
-  aspect-ratio: 5 / 3;
-  border: 1px solid #ddd;
-  border-radius: 0.25em;
+@media screen and (min-width: 768px) {
+  .swatches-container > * {
+    flex: 0 0 calc((100% - 3rem) / 3);
+  }
 }
 
-.swatch-name {
-  font-weight: 600;
-  padding: 0.5em 0 0.25em;
-}
 
-.swatch-value,
 .font-sample-value {
   color: #6b6b6b;
   font-size: 0.875em;

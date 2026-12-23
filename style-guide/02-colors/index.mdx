@@ -4,12 +4,8 @@ You can store design tokens as JSON in under the `tokens` directory and then ref
 
 Check out <a href="https://bjankord.github.io/color-swatch/" target="_blank">color-swatch</a> to help display colors in your style guide.
 
-<ul class="swatches">
-  {Object.entries(brand).map(([name, value]) => (
-    <li class="swatch">
-      <div class="swatch-color" style={`background: ${value}`} />
-      <div class="swatch-name">{name}</div>
-      <code class="swatch-value">{value}</code>
-    </li>
-  ))}
-</ul>
+<div class="swatches-container">
+{Object.entries(brand).map(([name, value]) => (
+  <color-swatch color-value={value} color-name={name}>{`${value}`}</color-swatch>
+))}
+</div>
